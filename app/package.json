@@ -68,7 +68,7 @@
     "electron-updater": "6.8.10",
     "js-yaml": "4.3.2",
     "pnpm": "11.7.0",
-    "ws": "8.18.3",
+    "ws": "8.23.1",
     "yaml": "2.9.1"
   },
   "devDependencies": {
